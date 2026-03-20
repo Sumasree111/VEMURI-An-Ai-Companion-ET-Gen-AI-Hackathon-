@@ -1,0 +1,7 @@
+{
+  "name": "VEMURI AI Companion",
+  "description": "A multilingual personal AI companion with secure memory recall and voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
